@@ -1,9 +1,133 @@
-# Healing Frequencies - downloads
+<p align="center">
+  <img src="images/banner.png" alt="Healing Frequencies: tones, binaural beats, soundscapes, guided breathing and mantras" width="100%">
+</p>
 
-Android app: pathology-to-frequency lookup, tones, binaural beats, soundscapes and the Harmonic Engine.
+<h1 align="center">Healing Frequencies</h1>
 
-**Download:** open the [latest release](../../releases/latest) on your phone and tap
-`HealingFrequencies-arm64-release.apk` (use the universal one if it does not install).
+<p align="center">
+  A free Android app for listening to frequencies, binaural beats and generated soundscapes,<br>
+  with guided breathing and mantra sessions. Everything runs on the phone, with no internet connection.
+</p>
 
-Android will ask to allow installing from this source: that is normal for apps outside the Play Store.
-If an older build is installed, uninstall it first.
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Semper79/healing-frequencies-releases?label=Download%20latest&style=for-the-badge&color=2ea878" alt="Download the latest version"></a>
+</p>
+
+<p align="center">
+  <img src="images/home.png" alt="Home screen with the shortcuts" width="200">
+  <img src="images/engine.png" alt="Harmonic Engine" width="200">
+  <img src="images/now_playing.png" alt="Binaural beat playing" width="200">
+  <img src="images/breathing_session.png" alt="Guided breathing session" width="200">
+</p>
+
+## Download and install
+
+1. On your Android phone, open the **[latest release](../../releases/latest)**.
+2. Tap **`HealingFrequencies-arm64-release.apk`** (recent 64-bit phones, smaller download).
+   If it does not install, use **`HealingFrequencies-release.apk`**, which works on any phone.
+3. Android asks to allow installing from this source. That is normal for apps that do not come from the Play Store.
+4. Open the downloaded file and tap **Install**.
+
+New versions install over the old one and keep your favorites, sequences and diary.
+The app needs Android 7.0 or later. There is no iPhone version.
+
+## What you can do with it
+
+### Look up a condition and play its frequencies
+
+Search a list of about 1,500 conditions and get the frequencies traditionally associated with each one
+(a "Rife-style" list). Tap one to play it, or play the whole set one after another.
+You can also type any frequency yourself and save it.
+
+### Binaural beats, also without headphones
+
+Every beat can be played in three ways:
+
+| Mode | How it works | Headphones |
+| --- | --- | --- |
+| **Binaural** | A slightly different tone in each ear | Required |
+| **Speakers** (monaural) | The two tones are mixed before they reach you | Not needed |
+| **Pulse** (isochronic) | One tone switched on and off at the beat rate | Not needed |
+
+You can choose the waveform, add white, pink or brown noise, and set the two volumes separately.
+
+### Presets by goal
+
+<img src="images/presets.png" alt="Presets filtered by goal" width="200" align="right">
+
+Ready-made combinations for sleep, relaxation, meditation, focus and energy, with a filter by goal.
+Each preset says what it plays and why, and includes a short "what is it for" note that separates
+what is documented from what is tradition.
+
+### Sequences and timers
+
+Build your own session from several steps, each with its own duration, with an optional bell between steps.
+Timers go from 5 minutes to 8 hours and end with a slow fade-out, so nothing wakes you up.
+Playback continues with the screen off, and a dark-screen mode is there for the night.
+
+### Play your own music with a tone
+
+Choose a track from your phone and play it together with a frequency.
+**Retune** shifts a track so that its tuning matches the frequency you picked.
+
+<br clear="right">
+
+### The Harmonic Engine
+
+<img src="images/engine.png" alt="Harmonic Engine" width="200" align="right">
+
+A generator that composes music in real time: nothing is recorded, so it never repeats.
+
+- **Moods**: colours, relaxation, body, mind, day and night, each with its note, scale, beat and nature scene.
+- **Eastern arts**: scenes and sounds for yoga, zen meditation and tai chi, with Tibetan bowls, bells and gongs
+  at the interval you choose.
+- Guided sessions, a sleep timer, full screen, and casting to a TV.
+
+<br clear="right">
+
+### Guided breathing
+
+<img src="images/breathing.png" alt="Breathing guide by benefit" width="200" align="right">
+
+Start from what you need (calm down quickly, fall asleep, focus, find energy, prepare for meditation)
+and the app tells you how the breath should be and which exercise fits.
+Eight techniques, among them 4-7-8, box breathing and coherent breathing, each with step-by-step
+instructions, its origin, and a circle that grows and shrinks to set the pace.
+
+<br clear="right">
+
+### Mantras
+
+<img src="images/mantra.png" alt="Mantra list" width="200" align="right">
+
+Seven traditional mantras (So Ham, Om, Om Mani Padme Hum and others) with how to repeat them,
+where they come from, a counter of repetitions like a mala, a soft drone and bells.
+You can also use a word of your own.
+
+<br clear="right">
+
+### And also
+
+- **Favorites** and a **diary** to note how you felt after each session.
+- **Share codes**: turn a sound into a short code and send it to a friend, who imports it in one tap.
+- **English and Italian**, switchable in Settings.
+- Four visual styles (forest, snowy mountains, ocean islands, cosmic), light and dark.
+- A **Massage** section with illustrated guides is in preparation and shows as "Soon".
+
+## Privacy
+
+- No account, no ads, no tracking.
+- The app has no internet permission: it cannot send anything anywhere.
+- Favorites, sequences and diary stay on your phone.
+
+## Please read
+
+These frequencies and practices are for personal wellness and relaxation only.
+They are not scientifically validated as treatments and are **not a substitute for a doctor's diagnosis,
+advice or care**. Do not listen to binaural beats while driving or operating machinery.
+If you have epilepsy, a heart condition or are pregnant, ask your doctor before using beats or breath-holding exercises.
+Keep the volume low: comfortable listening is enough.
+
+## Feedback
+
+Found a problem or have an idea? Open an [issue](../../issues).
