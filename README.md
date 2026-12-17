@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="images/banner.png" alt="Healing Frequencies: tones, binaural beats, soundscapes, guided breathing and mantras" width="100%">
+  <img src="images/banner.png" alt="Healing Frequencies: tones, binaural beats, soundscapes, guided breathing, mantras and singing bowls" width="100%">
 </p>
 
 <h1 align="center">Healing Frequencies</h1>
 
 <p align="center">
   A free Android app for listening to frequencies, binaural beats and generated soundscapes,<br>
-  with guided breathing and mantra sessions. Everything runs on the phone, with no internet connection.
+  with guided breathing, mantra and singing bowl sessions. Everything runs on the phone, with no internet connection.
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img src="images/home.png" alt="Home screen with the shortcuts" width="200">
+  <img src="images/home.png" alt="Home screen with the Listen, Practice and My space sections" width="200">
   <img src="images/engine.png" alt="Harmonic Engine" width="200">
   <img src="images/now_playing.png" alt="Binaural beat playing" width="200">
-  <img src="images/breathing_session.png" alt="Guided breathing session" width="200">
+  <img src="images/bowls_play_en.png" alt="Singing bowl vibrating, with its frequencies" width="200">
 </p>
 
 ## Download and install
@@ -29,9 +29,14 @@
 4. Open the downloaded file and tap **Install**.
 
 New versions install over the old one and keep your favorites, sequences and diary.
+To see if there is one, open **Settings** and tap **Check for updates**: it opens this page in your browser.
 The app needs Android 7.0 or later. There is no iPhone version.
 
 ## What you can do with it
+
+The app has three sections: **Listen** (conditions, presets, Harmonic Engine, your music),
+**Practice** (breathing, mantras, singing bowls) and **My space** (favorites, sequences, diary).
+A short tutorial opens the first time, and again whenever you tap **?**.
 
 ### Look up a condition and play its frequencies
 
@@ -103,6 +108,23 @@ instructions, its origin, and a circle that grows and shrinks to set the pace.
 Seven traditional mantras (So Ham, Om, Om Mani Padme Hum and others) with how to repeat them,
 where they come from, a counter of repetitions like a mala, a soft drone and bells.
 You can also use a word of your own.
+
+<br clear="right">
+
+### Singing bowls
+
+<img src="images/bowls_en.png" alt="Choosing a singing bowl by size" width="200" align="right">
+
+Nine bowls, from 46 to 10 cm, each with its vibration frequencies. Tap one to strike it, or circle it
+with a finger to make it sing, with a padded, suede or wooden mallet.
+
+Nine techniques are explained step by step, from the soft strike to the singing rim, the water bowl and
+the wah-wah. Each one can play for 3 to 60 minutes.
+
+The sound is not a recording: the app simulates the bowl live. The model and the measurements come from
+published studies (Inácio, Henrique and Antunes, 2003; Terwagne and Bush, 2011). Three bowls use fully
+measured frequencies, two a measured main note, and four are calculated from them; the app says which.
+Low bowls need headphones.
 
 <br clear="right">
 
