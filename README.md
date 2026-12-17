@@ -6,7 +6,7 @@
 
 <p align="center">
   A free Android app for listening to frequencies, binaural beats and generated soundscapes,<br>
-  with guided breathing, mantra and singing bowl sessions. Everything runs on the phone, with no internet connection.
+  with guided breathing, mantra, singing bowl and tuning fork sessions. Everything runs on the phone, with no internet connection.
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ The app needs Android 7.0 or later. There is no iPhone version.
 ## What you can do with it
 
 The app has three sections: **Listen** (conditions, presets, Harmonic Engine, your music),
-**Practice** (breathing, mantras, singing bowls) and **My space** (favorites, sequences, diary).
+**Practice** (breathing, mantras, singing bowls, tuning forks) and **My space** (favorites, sequences, diary).
 A short tutorial opens the first time, and again whenever you tap **?**.
 
 ### Look up a condition and play its frequencies
@@ -125,6 +125,25 @@ The sound is not a recording: the app simulates the bowl live. The model and the
 published studies (Inácio, Henrique and Antunes, 2003; Terwagne and Bush, 2011). Three bowls use fully
 measured frequencies, two a measured main note, and four are calculated from them; the app says which.
 Low bowls need headphones.
+
+<br clear="right">
+
+### Tuning forks
+
+<img src="images/forks_en.png" alt="Choosing a tuning fork" width="200" align="right">
+
+Nineteen forks in four families: weighted (32 to 136.1 Hz), Solfeggio (174 to 963 Hz),
+harmony (C 256, G 384, A 432) and crystal (4096 to 4225 Hz). Tap one to strike it, slide sideways to turn it.
+You choose where to hold it (near the ear, at arm's length, on a wooden table, on the body)
+and what to strike it with.
+
+Eight techniques are explained step by step, each with a timed session. One is mindful listening:
+you follow the sound until it disappears.
+
+As with the bowls, the sound is simulated live. It follows the published acoustics of tuning forks
+(Russell, 2020); how long each fork rings is our estimate, not a measurement. The meanings given to the
+frequencies are shown as tradition, with a note on what research has and has not found.
+A phone cannot reproduce the vibration of a real fork on the body, and the lowest forks need headphones.
 
 <br clear="right">
 
