@@ -128,6 +128,23 @@ Low bowls need headphones.
 
 <br clear="right">
 
+#### Record and share what you play
+
+<img src="images/bowl_record_en.png" alt="Recording a singing bowl played by hand, full screen" width="200" align="right">
+
+Tap **Record**, choose the mallet, the strength and the room, and after a 3 second countdown the bowl fills
+the screen for you to play, for up to 5 minutes. **Cancel recording** stops without saving;
+**Finish recording** saves it up to the moment the bowl stops vibrating, and asks for a name.
+
+Saved vibrations are listed under **Your vibrations**, where you can play them again and share them
+(Telegram, WhatsApp, email and so on) in two ways:
+
+- **With who has the app**: a file of a few kB that holds your gestures. The app plays it back on the same bowl.
+  To open one you received, tap it in the chat and choose Healing Frequencies, or use **Open a received one**.
+- **As audio**: a WAV file that plays anywhere, about 10 MB per minute.
+
+<br clear="right">
+
 ### Tuning forks
 
 <img src="images/forks_en.png" alt="Choosing a tuning fork" width="200" align="right">
